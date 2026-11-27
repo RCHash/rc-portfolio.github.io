@@ -1,0 +1,568 @@
+/* MISSING: CHECK OUT https://www.laodab.com/resource/colourpro/create FOR A DIFFERENT COLOR PALETTE */
+
+:root {
+    /* define main color variables */
+    --stable: #dcdde1;
+    --main_background: #7f8fa6; /* background color */
+    --main_foreground: #192a56; /* primary color */
+    --secondary_background: #718093; /* accent and background color */
+    --secondary_foreground: #192a56; /* primary color */
+    --hover_decoration: #c23616; /* accent color */
+    --secondary_decoration: #dcdde1; /* accent color */
+    /* define the dark mode color variables */
+    --dm_main_background: #2f3640; /* background color */
+    --dm_main_foreground: #dcdde1; /* background color */
+    --dm_secondary_background: #353b48; /* primary color */
+    --dm_secondary_foreground: #dcdde1; /* background color */
+    --dm_hover_decoration: #c23616; /* accent color */
+    --dm_secondary_decoration: #718093; /* accent and background color */
+    /* define the font */
+    --main_font: sans-serif;
+}
+
+/* The switch - the box around the slider */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+}
+/* Hide default HTML checkbox */
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+/* The slider frame */
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    -webkit-transition: .4s;
+    -moz-transition: .4s;
+    -o-transition: .4s;
+    -ms-transition: .4s;
+    -transition: .4s;
+    transition: .4s;
+}
+/* make the transition smoother */
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    -webkit-transition: .4s;
+    -moz-transition: .4s;
+    -o-transition: .4s;
+    -ms-transition: .4s;
+    -transition: .4s;
+    transition: .4s;
+}
+input:checked + .slider {
+    background-color: var(--main_background);
+}
+input:focus + .slider {
+    box-shadow: 0 0 1px #2196F3;
+}
+/* make it move to the side when checked */
+input:checked + .slider:before {
+    -webkit-transform: translateX(26px);
+    -moz-transform: translateX(26px);
+    -o-transform: translateX(26px);
+    -ms-transform: translateX(26px);
+    -transform: translateX(26px);
+    transform: translateX(26px);
+}
+/* Rounded sliders */
+.slider.round {
+    border-radius: 34px;
+}
+.slider.round:before {
+    border-radius: 50%;
+}
+
+#slide-counter {
+    color: var(--main_background);
+    position: absolute;
+    width: 100%;
+    height: 0px;
+    bottom: 5%;
+    right: 5%;
+    text-align: right;
+    /* alter the order in which it'll show (in front of practically everything else) */
+    z-index: 6;
+}
+
+/* default style for the website */
+body {
+    font-family: var(--main_font);
+    font-size: 16px;
+    color: var(--secondary_foreground);
+    background-color: var(--main_foreground);
+    letter-spacing: 1px;
+    /* margin: 0; */
+}
+
+/* alter the slides-navigation class to make them look like icons*/
+.slides-navigation {
+    /* alter the order in which it'll show (in front of practically everything else) */
+    z-index: 6;
+}
+
+.slides-navigation .prev,
+.slides-navigation .next {
+    width: 42px;
+    height: 42px;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.slides-navigation a.prev {
+    left: 20px;
+    background-image: url(../img/icons/arrow-L-64W.png);
+}
+
+.slides-navigation a.next {
+    right: 20px;
+    background-image: url(../img/icons/arrow-R-64W.png);
+}
+
+.overlay {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    /* alter the order in which it'll show (behind the buttons) */
+    z-index: 3;
+    background-color: rgba(0,0,0,0.1);
+}
+
+.title-message {
+    position: absolute;
+    width: 100%;
+    height: 250px;
+    top:50%;
+    /* make it appear last */
+    z-index: 5;
+    text-align: center;
+    margin-top: -125px;
+}
+
+.title-message .heading p {
+    color: var(--stable);
+    text-shadow: 0px 2px 5px rgba(0,0,0,0.4);
+    font-weight: 100;
+    letter-spacing: 7px;
+}
+
+.title-message .heading .main {
+    font-size: 44px;
+}
+
+.title-message .heading .sub {
+    font-size: 24px;
+    /* padding-left: 20%;
+    padding-right: 20%; */
+}
+
+.section {
+    padding: 100px 0;
+    background-color: var(--secondary_background);
+    text-shadow: 0px 1px 3px rgba(0,0,0,0.4);
+    font-weight: 100;
+    font-family: var(--main_font);
+}
+
+/* make the text align to center when the image changes position to the top of it */
+@media (max-width: 768px) {
+    .about-sub-section {
+        text-align: center;
+    }
+}
+
+.sub-heading {
+    padding-top: 15px;
+}
+
+.about-img {
+    max-width: 75%;
+    display: block;
+    margin: auto;
+    border-radius: 50%;
+    padding-bottom: 15px;
+}
+
+.copyright-section {
+    color: var(--main_foreground);
+    background-color: var(--main_background);
+    padding: 30px 5px;
+}
+
+.copyright-section p {
+    margin: 0;
+}
+
+.about-section {
+    background-color: var(--secondary_background);
+    color: var(--secondary_foreground);
+}
+
+.stats-section {
+    background-color: var(--secondary_background);
+}
+
+.skills-section {
+    color: var(--main_foreground);
+    background-color: var(--main_background);
+}
+
+.portfolio-section {
+    color: var(--main_foreground);
+    background-color: var(--main_background);
+}
+
+.skill {
+    text-align: center;
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+.percent {
+    position: absolute;
+    left: 45px;
+    bottom: 55px;
+}
+
+.chart .percent {
+    /* line-height: 152px; */
+    display: inline-block;
+    font-size: 35px;
+}
+
+/* add the percentage sign after the number after the element has been rendered */
+.chart .percent:after {
+    content: '%';
+}
+
+.chart {
+    position: relative;
+    width: 152px;
+    height: 152px;
+    /* display: inline-block; */
+    text-align: center;
+}
+
+.chart canvas {
+    position: relative;
+    left: 0px;
+    top: 0px;
+}
+
+.square-item {
+    margin-top: 30px;
+    position: relative;
+}
+
+.square-inner-container {
+    position: relative;
+    padding: 50px 10px 35px 10px;
+    text-align: center;
+    border: 2px solid var(--secondary_decoration);
+    border-top: none;
+}
+
+/* create two lines at the top of the square-inner-container */
+.square-inner-container:after,
+.square-inner-container:before {
+    content: '';
+    position: absolute;
+    top: 0px;
+    width: 30%;
+    border-bottom: 2px solid var(--secondary_decoration);
+}
+
+/* move one of the created lines to the right */
+.square-inner-container:before {
+    right: 0px;
+}
+
+/* move one of the created lines to the left */
+.square-inner-container:after {
+    left: 0px;
+}
+
+.square-content h2 {
+    font-size: 56px;
+    margin-bottom: 10px;
+    font-weight: 400;
+    color: var(--main_foreground);
+}
+
+.square-content h3 {
+    font-size: 16px;
+    font-weight: 600px;
+    margin: 0px;
+    color: var(--secondary_foreground);
+}
+
+.square-icon {
+    color: var(--hover_decoration);
+    position: absolute;
+    left: 50%;
+    top: -30px;
+    width: 40%;
+    height: 60px;
+    font-size: 45px;
+    margin-left: -20%;
+}
+
+.contact-section h3 a,
+.contact-section p a {
+    color: var(--secondary_foreground);
+}
+
+.contact-button {
+    /* this is commented out so that the button can be clearly evident regardless of mouse hover */
+    /* color: var(--secondary_foreground); */
+    padding: 15px 20px;
+    display: inline-block;
+    margin-top: 20px;
+    /* this is commented out so that the button can be clearly evident regardless of mouse hover */
+    /* border: 1px solid var(--secondary_foreground); */
+    border-radius: 2px;
+    margin-top: 20px;
+    font-weight: bold;
+    /* this is inserted here so that the button can be clearly evident regardless of mouse hover */
+    text-decoration: none;
+    color: var(--stable);
+    border: 1px solid var(--hover_decoration);
+    background-color: var(--hover_decoration);
+}
+
+.contact-button:hover {
+    border: 1px solid var(--stable);
+    /* this is commented out so that the button can be clearly evident regardless of mouse hover */
+    /* background-color: var(--hover_decoration); */
+    /* text-decoration: none; */
+    /* color: var(--main_foreground); */
+}
+
+.filter a {
+    color: var(--secondary_foreground);
+    border: 1px solid var(--secondary_foreground);
+    padding: 10px;
+    display: block;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.filter a:hover,
+.filter .current {
+    color: var(--stable);
+    border: 1px solid var(--hover_decoration);
+    background-color: var(--hover_decoration);
+}
+
+.filter li {
+    margin-top: 15px;
+    display: inline-block;
+    padding: 5px;
+}
+
+.filter {
+    text-align: center;
+    width: 100%;
+}
+
+.section .heading {
+    text-align: center;
+    padding-bottom: 40px;
+    width: 100%;
+}
+
+.items li {
+    display: inline-block;
+    padding: 5px;
+}
+
+.items-container {
+    width: 100%;
+}
+
+.items li img {
+    width: 100%;
+    /* add a transition animation for each type of browser */
+    -webkit-transition: all 0.2s linear, 1s;
+    -moz-transition: all 0.2s linear, 1s;
+    -o-transition: all 0.2s linear, 1s;
+    -ms-transition: all 0.2s linear, 1s;
+    -transition: all 0.2s linear, 1s;
+}
+
+.items .item {
+    position: relative;
+    display: block;
+    overflow: hidden;
+}
+
+.icons {
+    position: absolute;
+    width: 90px;
+    height: 40px;
+    left: 50%;
+    top: 50%;
+    margin: -20px auto 0px -47px;
+    text-align: center;
+    z-index: 3;
+}
+
+.items .icons i {
+    color: var(--main_foreground);
+    font-size: 20px;
+    margin-top: 9px;
+}
+
+.items a {
+    width: 40px;
+    height: 40px;
+    background-color: var(--hover_decoration);
+    position: relative;
+    display: inline-block;
+    /* add a transition animation for each type of browser */
+    -webkit-transition: all 0.2s linear, 0.2s;
+    -moz-transition: all 0.2s linear, 0.2s;
+    -o-transition: all 0.2s linear, 0.2s;
+    -ms-transition: all 0.2s linear, 0.2s;
+    -transition: all 0.2s linear, 0.2s;
+}
+
+.items {
+    padding: 0;
+}
+
+.items .image-overlay {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    opacity: 0;
+    /* add a transition animation for each type of browser */
+    -webkit-transition: all 0.2s linear, 1s;
+    -moz-transition: all 0.2s linear, 1s;
+    -o-transition: all 0.2s linear, 1s;
+    -ms-transition: all 0.2s linear, 1s;
+    -transition: all 0.2s linear, 1s;
+}
+
+.items .item:hover .image-overlay {
+    opacity: 1;
+}
+
+.items .open-button {
+    float: left;
+    left: -200px;
+}
+
+.items .project-link {
+    float: right;
+    right: -200px;
+}
+
+.items .item:hover img {
+    /* add a transform animation for each type of browser */
+    -webkit-transform: scale(1.05, 1.05);
+    -moz-transform: scale(1.05, 1.05);
+    -o-transform: scale(1.05, 1.05);
+    -ms-transform: scale(1.05, 1.05);
+    -transform: scale(1.05, 1.05);
+}
+
+.items .item:hover .open-button {
+    left: 0px;
+}
+
+.items .item:hover .project-link {
+    right: 0px;
+}
+
+#navigation {
+    color: var(--secondary_foreground);
+    background-color: var(--secondary_background);
+    padding: 20px 10px;
+    /* make sure it's on top */
+    z-index: 100;
+}
+
+#navigation li {
+    padding: 0px 10px;
+}
+
+#navigation a {
+    color: var(--main_foreground);
+}
+
+.navbar-brand,
+.navbar-brand:hover {
+    color: var(--main_foreground);
+    border: none;
+}
+
+/* change the navigation icon */
+.navbar-toggler,
+.navbar-toggler:hover {
+    color: var(--main_foreground);
+    background-size: 100%;
+}
+
+.fixedNav #navigation {
+    position: fixed;
+    top: 0px;
+    width: 100%;
+}
+
+.loader {
+    width: 100%;
+    height: 100%;
+    background-color: var(--main_background);
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: 1000;
+}
+
+.loader .inner {
+    width: 100%;
+    height: 100%;
+    background: url(../img/loader.gif) center center no-repeat;
+}
+
+/* color pallet (from https://flatuicolors.com/palette/gb)
+Protoss Pylon: #00a8ff
+Vanadyl Blue: #0097e6
+Periwinkle: #9c88ff
+Matt Purple: #8c7ae6
+Rise-N-Shine: #fbc531
+Nanohanacha Gold: #e1b12c
+Download Progress: #4cd137
+Skirret Green: #44bd32
+Seabrook: #487eb0
+Naval: #40739e
+Nasturcian flower: #e84118
+Harley Davidson Orange: #c23616
+Lynx White: #f5f6fa
+Hint of Pensive: #dcdde1
+Blueberry Soda: #7f8fa6
+Chain Gang Grey: #718093
+Mazarine Blue: #273c75
+Pico Void: #192a56
+Blue Nights: #353b48
+Electromagnetic: #2f3640
+*/

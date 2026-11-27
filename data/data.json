@@ -1,0 +1,19 @@
+{
+    "data-percent":
+    {
+        "Project Management":[99,"Used in most of my professional projects."],
+        "Python":[95, "Used in most of my personal and professional projects."],
+        "Bash":[90, "Used in many of my personal projects."],
+        "HTML":[65, "Used in some of my personal projects."],
+        "JavaScript":[60, "Used in some of my personal projects."],
+        "CSS":[60, "Used in some of my personal projects."]
+    },
+    "portfolio":
+    {
+        "Portfolio Page":["html css javascript","https://rchash.github.io/rc-portfolio.github.io/","Portfolio_Page.png","Portfolio_Page_thumb.png"]
+    },
+    "testimonials":
+    {
+        "temp":0
+    }
+}
