@@ -29,7 +29,6 @@ $(window).on("load", function() {
     });
 
     // Missing Future Feature: populate the testimonials section
-    // MISSING: POPULATE THE PORTFOLIO PROJECTS DATA IN THE data.json FILE
 
     // load and populate the data
     function load_and_populate() {
@@ -81,6 +80,7 @@ $(window).on("load", function() {
                     item.find("img").first().attr("src","img/portfolio/thumbnails/"+value[3])
                     item.find(".project-link").first().attr("href",value[1]);
                     item.find(".icons a").first().attr("href", "img/portfolio/"+value[2]);
+                    item.find(".icons a").first().attr("data-caption","<b>"+key+"</b>: "+value[4]);
                     // append the project to the list
                     $('.items').append(item);
                 });
@@ -340,6 +340,19 @@ $(document).ready(function() {
                 duration: 1500,
                 easing: 'linear',
                 queue: false
+            }
+        });
+        // for every item to be filtered
+        $(".items").find(".project").each(function() {
+            // check whether it has the selected class or whether the selector is *
+            if ($(this).hasClass(selector.slice(1)) || selector==="*") {
+                // remove the hidden-item class
+                $(this).removeClass("hidden-item");
+                console.log("Got here");
+            } else {
+                // add the hidden-item class
+                $(this).addClass("hidden-item");
+                console.log("Got here too");
             }
         });
         // return false to stop the clicked element from doing anything else

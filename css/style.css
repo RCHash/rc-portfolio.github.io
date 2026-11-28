@@ -1,4 +1,4 @@
-/* MISSING: CHECK OUT https://www.laodab.com/resource/colourpro/create FOR A DIFFERENT COLOR PALETTE */
+/* MISSING: CHECK OUT https://www.laodab.com/resource/colourpro/create FOR MORE COLOR PALETTES */
 
 :root {
     /* define main color variables */
@@ -140,7 +140,7 @@ body {
     position: absolute;
     /* alter the order in which it'll show (behind the buttons) */
     z-index: 3;
-    background-color: rgba(0,0,0,0.1);
+    background-color: rgba(0,0,0,0.3);
 }
 
 .title-message {
@@ -225,6 +225,10 @@ body {
 .portfolio-section {
     color: var(--main_foreground);
     background-color: var(--main_background);
+}
+
+.portfolio-section .buffer {
+    height: 90px;
 }
 
 .skill {
@@ -409,6 +413,8 @@ body {
     position: relative;
     display: block;
     overflow: hidden;
+    height: 180px;
+    width: 180px;
 }
 
 .icons {
@@ -474,6 +480,10 @@ body {
 .items .project-link {
     float: right;
     right: -200px;
+}
+
+.items .hidden-item {
+    visibility: hidden;
 }
 
 .items .item:hover img {
