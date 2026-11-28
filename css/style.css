@@ -8,7 +8,7 @@
     --secondary_background: #dcdde1; /* accent and background color */
     --secondary_foreground: #192a56; /* primary color */
     --hover_decoration: #c23616; /* accent color */
-    --secondary_decoration: #dcdde1; /* accent color */
+    --secondary_decoration: #192a56; /* accent color */
     /* define the dark mode color variables */
     --dm_main_background: #2f3640; /* background color */
     --dm_main_foreground: #dcdde1; /* background color */
@@ -189,7 +189,7 @@ body {
     .about-sub-section p,
     .about-sub-section h2,
     .about-sub-section h3 {
-        padding-right: 20%;
+        padding-right: 10%;
     }
 }
 
@@ -336,8 +336,8 @@ body {
 .contact-section p,
 .contact-section h2,
 .contact-section h3 {
-    width: 80%;
-    padding-left: 20%;
+    width: 90%;
+    padding-left: 10%;
 }
 
 .contact-section h3 a,

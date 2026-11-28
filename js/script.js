@@ -244,7 +244,7 @@ $(document).ready(function() {
 
     // set the basic colors to pass to the pie charts
     var hover_dec=hover_decoration;
-    var sec_background=secondary_decoration;
+    var sec_background=secondary_background;
 
     // based on the check property of the dark mode switch
     $("#dm_checkbox").click(function() {
@@ -269,7 +269,7 @@ $(document).ready(function() {
             $("html").css("--secondary_decoration",secondary_decoration);
             // update the colors to pass to the pie charts
             hover_dec=hover_decoration;
-            sec_background=secondary_decoration;
+            sec_background=secondary_background;
         }
         // update the pie charts
         $('.chart').each(function() {
