@@ -134,6 +134,11 @@ body {
     background-image: url(../img/icons/arrow-R-64W.png);
 }
 
+.linkedin-logo img {
+    height: 3%;
+    width: 3%;
+}
+
 .overlay {
     width: 100%;
     height: 100%;
@@ -194,7 +199,7 @@ body {
 }
 
 .sub-heading {
-    padding-top: 15px;
+    padding-top: 30px;
 }
 
 .about-img {
