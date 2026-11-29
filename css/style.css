@@ -135,8 +135,9 @@ body {
 }
 
 .linkedin-logo img {
-    height: 3%;
-    width: 3%;
+    height: 20px;
+    width: 20px;
+    margin-bottom: 6px;
 }
 
 .overlay {
