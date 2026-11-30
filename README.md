@@ -25,7 +25,9 @@ The technical features include:
 5. Owl Carousel for displaying skills;
 6. Dark mode switch button for people that require darker colors as a background;
 7. A sticky navigation menu that makes it easier for the user to switch between sections regardless of where the site window is scrolled to;
-8. A JSON data file that provides the page some of its information and makes it easy to update data without having to edit the HTML. It also makes the HTML code shorter and easier to maintain;
+8. A display section with dynamic filters for linking with the projects;
+9. A project image display that facilitates viewing the projects' images without moving to a different address;
+10. A JSON data file that provides the page some of its information and makes it easy to update data without having to edit the HTML. It also makes the HTML code shorter and easier to maintain;
 ### 3. Built With
 This project was built with JavaScript, HTML and CSS. The third-party libraries and packages are:
 1. CSS:
@@ -47,5 +49,6 @@ This project was built with JavaScript, HTML and CSS. The third-party libraries 
 
 It also uses free-to-use images from [Pexels](https://www.pexels.com/).
 ### 4. Contact
+You can find contact information [here](https://rchash.github.io/rc-portfolio.github.io/).
 ### 5. Acknowledgements
 This project was built upon the [Make a Responsive Portfolio Website: JavaScript and HTML](https://www.udemy.com/share/101w6E3@6LUP0BCo6PWhNutfF6CuADPtCtWTIcY7USZRVH5HfrqX-Kkt5EWnLd5rimnrxYZs/) Udemy course with bespoke modifications and new features of my own.
