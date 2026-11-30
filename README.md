@@ -7,6 +7,8 @@
 5. [Acknowledgements](#5-acknowledgements)
 ### 1. Overview
 This is a mobile- and desktop-friendly professional project portfolio page for displaying any sort of projects and boosting one's personal brand. It's intended for non-commercial use (due to the licences below).
+
+In order to use it for your own project portfolio, please replace the personal information and data with your own. **Don't** use any personal information or data already in this project, as it belongs to the author.
 ### 2. Features
 The project portfolio page encompasses the following sections:
 1. A landing frame with images to cause a visual impact first impression and displaying key aspects in text below the portfolio owner's name;
@@ -51,4 +53,4 @@ It also uses free-to-use images from [Pexels](https://www.pexels.com/).
 ### 4. Contact
 You can find contact information [here](https://rchash.github.io/rc-portfolio.github.io/).
 ### 5. Acknowledgements
-This project was built upon the [Make a Responsive Portfolio Website: JavaScript and HTML](https://www.udemy.com/share/101w6E3@6LUP0BCo6PWhNutfF6CuADPtCtWTIcY7USZRVH5HfrqX-Kkt5EWnLd5rimnrxYZs/) Udemy course with bespoke modifications and new features of my own.
+This project was built upon the [Make a Responsive Portfolio Website: JavaScript and HTML](https://www.udemy.com/share/101w6E3@6LUP0BCo6PWhNutfF6CuADPtCtWTIcY7USZRVH5HfrqX-Kkt5EWnLd5rimnrxYZs/) Udemy course with bespoke modifications, new features of my own and some minor bug fixes.
