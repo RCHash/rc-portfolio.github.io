@@ -9,6 +9,8 @@
 This is a mobile- and desktop-friendly professional project portfolio page for displaying any sort of projects and boosting one's personal brand. It's intended for non-commercial use (due to the licences below).
 
 In order to use it for your own project portfolio, please replace the personal information and data with your own. **Don't** use any personal information or data already in this project, as it belongs to the author.
+
+See a live example [here](https://rchash.github.io/rc-portfolio.github.io/)!
 ### 2. Features
 The project portfolio page encompasses the following sections:
 1. A landing frame with images to cause a visual impact first impression and displaying key aspects in text below the portfolio owner's name;
