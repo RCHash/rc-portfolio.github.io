@@ -14,19 +14,57 @@ function create_pie_chart(hdec, secbg) {
     });
 }
 
+function filter() {
+    $("#filters a").click(function() {
+        // remove the current class from the current item on the list
+        $("#filters .current").removeClass("current");
+        // add the current class to the clicked item
+        $(this).addClass("current");
+        // get the data filter info from the clicked item's attribute
+        var selector=$(this).attr("data-filter");
+        // activate isotope for the items class
+        $(".items").isotope({
+            // filter for the selected filter
+            filter: selector,
+            animationOptions: {
+                duration: 1500,
+                easing: 'linear',
+                queue: false
+            }
+        });
+        // for every item to be filtered
+        $(".items").find(".project").each(function() {
+            // check whether it has the selected class or whether the selector is *
+            if ($(this).hasClass(selector.slice(1)) || selector==="*") {
+                // remove the hidden-item class
+                $(this).removeClass("hidden-item");
+                console.log("Removed hidden-item class from "+$(this).text+" item");
+            } else {
+                // add the hidden-item class
+                $(this).addClass("hidden-item");
+                console.log("Added hidden-item class from "+$(this).text+" item");
+            }
+        });
+        // return false to stop the clicked element from doing anything else
+        return false;
+    });
+}
+
 // upon the loading process of the window
 $(window).on("load", function() {
-    // this code aims to prevent image overlapping, a bug that happens when loading the images on the portfolio section when the images load for the first time (when there's no cache)
-    // activate isotope for the items class
-    $(".items").isotope({
-        // filter for all
-        filter: '*',
-        animationOptions: {
-            duration: 1500,
-            easing: 'linear',
-            queue: false
-        }
-    });
+    // this code was removed to fix the issue #1
+    // MISSING: FIX IMAGE OVERLAPPING
+    // // this code aims to prevent image overlapping, a bug that happens when loading the images on the portfolio section when the images load for the first time (when there's no cache)
+    // // activate isotope for the items class
+    // $(".items").isotope({
+    //     // filter for all
+    //     filter: '*',
+    //     animationOptions: {
+    //         duration: 1500,
+    //         easing: 'linear',
+    //         queue: false
+    //     }
+    // });
 
     // Missing Future Feature: populate the testimonials section
 
@@ -325,39 +363,7 @@ $(document).ready(function() {
     });
 
     // make the filters work based on clicking an anchor tag from within the filters ID element
-    $("#filters a").click(function() {
-        // remove the current class from the current item on the list
-        $("#filters .current").removeClass("current");
-        // add the current class to the clicked item
-        $(this).addClass("current");
-        // get the data filter info from the clicked item's attribute
-        var selector=$(this).attr("data-filter");
-        // activate isotope for the items class
-        $(".items").isotope({
-            // filter for the selected filter
-            filter: selector,
-            animationOptions: {
-                duration: 1500,
-                easing: 'linear',
-                queue: false
-            }
-        });
-        // for every item to be filtered
-        $(".items").find(".project").each(function() {
-            // check whether it has the selected class or whether the selector is *
-            if ($(this).hasClass(selector.slice(1)) || selector==="*") {
-                // remove the hidden-item class
-                $(this).removeClass("hidden-item");
-                console.log("Removed hidden-item class from "+$(this).text+" item");
-            } else {
-                // add the hidden-item class
-                $(this).addClass("hidden-item");
-                console.log("Added hidden-item class from "+$(this).text+" item");
-            }
-        });
-        // return false to stop the clicked element from doing anything else
-        return false;
-    });
+    filter()
 
     // upon clicking on a navigation item
     $("#navigation li a").click(function(e) {
