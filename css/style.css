@@ -185,10 +185,17 @@ body {
     font-family: var(--main_font);
 }
 
+.about-sub-section p,
+.about-sub-section h4 {
+    font-weight: 550;
+}
+
 /* make the text align to center when the image changes position to the top of it */
 @media (max-width: 768px) {
     .about-sub-section {
         text-align: center;
+        padding-right: 5%;
+        padding-left: 5%;
     }
 }
 @media (min-width: 768px) {
@@ -408,6 +415,7 @@ body {
     text-align: center;
     padding-bottom: 40px;
     width: 100%;
+    font-weight: bold;
 }
 
 .items li {
