@@ -348,11 +348,11 @@ $(document).ready(function() {
             if ($(this).hasClass(selector.slice(1)) || selector==="*") {
                 // remove the hidden-item class
                 $(this).removeClass("hidden-item");
-                console.log("Got here");
+                console.log("Removed hidden-item class from "+$(this).text+" item");
             } else {
                 // add the hidden-item class
                 $(this).addClass("hidden-item");
-                console.log("Got here too");
+                console.log("Added hidden-item class from "+$(this).text+" item");
             }
         });
         // return false to stop the clicked element from doing anything else
