@@ -15,7 +15,13 @@
     {
         "Java":"java.png",
         "Docker":"docker.png",
-        "Kubernetes":"kubernetes.png"
+        "Kubernetes":"kubernetes.png",
+        "C":"c.png",
+        "C++":"cpp.png",
+        "Bootstrap":"bootstrap.png",
+        "MySQL":"mysql.png",
+        "PostgreSQL":"postgresql.png",
+        "Node.js":"node.png"
     },
     "portfolio":
     {
