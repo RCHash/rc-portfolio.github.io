@@ -11,6 +11,12 @@
         "CSS":[60, "Used in some of my personal projects."],
         "SQL":[50, "Used in some of my personal projects."]
     },
+    "sec_skills":
+    {
+        "Java":"java.png",
+        "Docker":"docker.png",
+        "Kubernetes":"kubernetes.png"
+    },
     "portfolio":
     {
         "Portfolio Page":["html css javascript","https://github.com/RCHash/rc-portfolio.github.io","Portfolio_Page.png","Portfolio_Page_thumb.png","A custom-made professional portfolio website."],

@@ -14,11 +14,7 @@ function create_pie_chart(hdec, secbg) {
     });
 }
 
-// populate the secondary carousel
-function populate_sec_carousel() {
-    // get the carousel element
-    const carousel = $(".owl2");
-    // initialize after adding the new items.
+function initialize_carousel(carousel, forward) {
     carousel.owlCarousel({
         loop:true,
         items: 4,
@@ -26,6 +22,7 @@ function populate_sec_carousel() {
         autoplayTimeout: 4000,
         loop: true,
         smartSpeed: 2000,
+        rtl: forward, // loop direction
         responsiveRefreshRate:10,
         // mouseDrag: false,
         // touchDrag: false,
@@ -47,6 +44,31 @@ function populate_sec_carousel() {
             }
         }
     });
+}
+
+// populate the secondary carousel
+function populate_sec_carousel(secsk_data) {
+    // get the carousel element
+    const carousel = $(".owl2");
+    // get the first skill as a template
+    const skill_template = carousel.find(".other-skill").first();
+    // if there is such a template
+    if (skill_template.length) {
+        // destroy the carousel
+        // carousel.trigger("destroy.owl.carousel");
+        // carousel.empty();
+        // // for every skill data entry
+        // Object.entries(secsk_data).forEach(([key, value]) => {
+        //     // create a new skill based on the template
+        //     const skill = skill_template.clone();
+        //     // update the cloned skill's parameters
+        //     skill.find(".skill-name").first().text(key);
+        //     // append the skill to the chart
+        //     carousel.append(skill);
+        //     // initialize after adding the new items
+        //     initialize_carousel(carousel, false);
+        // });
+    }
 }
 
 function filter() {
@@ -74,11 +96,9 @@ function filter() {
         //     if ($(this).hasClass(selector.slice(1)) || selector==="*") {
         //         // remove the hidden-item class
         //         $(this).removeClass("hidden-item");
-        //         console.log("Removed hidden-item class from "+$(this).text+" item");
         //     } else {
         //         // add the hidden-item class
         //         $(this).addClass("hidden-item");
-        //         console.log("Added hidden-item class from "+$(this).text+" item");
         //     }
         // });
         // return false to stop the clicked element from doing anything else
@@ -112,6 +132,9 @@ $(window).on("load", function() {
                 // get the skills
                 skill_data= data['data-percent'] ?? {};
                 populate_carousel(skill_data);
+                // get the secondary skill data
+                secsk_data= data['sec_skills'] ?? {};
+                populate_sec_carousel(secsk_data);
                 // get the portfolio entries
                 portfolio_data=data['portfolio'] ?? {};
                 populate_portfolio(portfolio_data);
@@ -158,7 +181,6 @@ $(window).on("load", function() {
                     // append the project to the list
                     $('.items').append(item);
                 });
-                // console.log(items);
             }
         } else {
             console.error("Portfolio data is empty.");
@@ -176,7 +198,7 @@ $(window).on("load", function() {
             // if there is such a template
             if (skill_template.length) {
                 // destroy the carousel
-                carousel.trigger("destroy.owl.carousel");
+                // carousel.trigger("destroy.owl.carousel");
                 carousel.empty();
 
                 // for every skill data entry
@@ -191,36 +213,8 @@ $(window).on("load", function() {
                     // append the skill to the chart
                     carousel.append(skill);
                 });
-
-                // initialize after adding the new items.
-                carousel.owlCarousel({
-                    loop:true,
-                    items: 4,
-                    autoplay: true,
-                    autoplayTimeout: 4000,
-                    loop: true,
-                    smartSpeed: 2000,
-                    responsiveRefreshRate:10,
-                    // mouseDrag: false,
-                    // touchDrag: false,
-                    // margin:10,
-                    // nav:true,
-                    // change the visible items based on screen size
-                    responsive:{
-                        0:{
-                            items:1
-                        },
-                        480:{
-                            items:2
-                        },
-                        768:{
-                            items:3
-                        },
-                        938:{
-                            items:4
-                        }
-                    }
-                });
+                // initialize after adding the new items
+                initialize_carousel(carousel, false);
             }
             // get the chart element
             $('.chart').each(function() {
