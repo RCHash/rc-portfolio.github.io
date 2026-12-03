@@ -32,19 +32,20 @@ function filter() {
                 queue: false
             }
         });
-        // for every item to be filtered
-        $(".items").find(".project").each(function() {
-            // check whether it has the selected class or whether the selector is *
-            if ($(this).hasClass(selector.slice(1)) || selector==="*") {
-                // remove the hidden-item class
-                $(this).removeClass("hidden-item");
-                console.log("Removed hidden-item class from "+$(this).text+" item");
-            } else {
-                // add the hidden-item class
-                $(this).addClass("hidden-item");
-                console.log("Added hidden-item class from "+$(this).text+" item");
-            }
-        });
+        // removed as a consequence of the solution for issue #1
+        // // for every item to be filtered
+        // $(".items").find(".project").each(function() {
+        //     // check whether it has the selected class or whether the selector is *
+        //     if ($(this).hasClass(selector.slice(1)) || selector==="*") {
+        //         // remove the hidden-item class
+        //         $(this).removeClass("hidden-item");
+        //         console.log("Removed hidden-item class from "+$(this).text+" item");
+        //     } else {
+        //         // add the hidden-item class
+        //         $(this).addClass("hidden-item");
+        //         console.log("Added hidden-item class from "+$(this).text+" item");
+        //     }
+        // });
         // return false to stop the clicked element from doing anything else
         return false;
     });

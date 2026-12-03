@@ -418,14 +418,6 @@ body {
     font-weight: bold;
 }
 
-.items li {
-    display: inline-block;
-    padding-right: 100px;
-    padding-left: 100px;
-    padding-top: 5px;
-    padding-bottom: 5px;
-}
-
 .items-container {
     width: 100%;
 }
@@ -440,12 +432,46 @@ body {
     -transition: all 0.2s linear, 1s;
 }
 
+@media (max-width: 575px) {
+    .items .item {
+        position: relative;
+        display: block;
+        overflow: hidden;
+        height: 150px;
+        width: 150px;
+    }
+    .items li {
+        display: inline-block;
+        padding-right: 20px;
+        padding-left: 20px;
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+}
+@media (min-width: 575px) {
+    .items .item {
+        position: relative;
+        display: block;
+        overflow: hidden;
+        height: 180px;
+        width: 180px;
+    }
+    .items li {
+        padding-right: 100px;
+        padding-left: 100px;
+    }
+}
+
+.items li {
+    display: inline-block;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
 .items .item {
     position: relative;
     display: block;
     overflow: hidden;
-    height: 180px;
-    width: 180px;
 }
 
 .icons {
@@ -513,9 +539,10 @@ body {
     right: -200px;
 }
 
-.items .hidden-item {
+/* removed as a consequence of the solution for issue #1 */
+/* .items .hidden-item {
     visibility: hidden;
-}
+} */
 
 .items .item:hover img {
     /* add a transform animation for each type of browser */
