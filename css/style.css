@@ -251,7 +251,8 @@ body {
     height: 90px;
 }
 
-.skill {
+.skill,
+.other-skill {
     text-align: center;
     font-size: 20px;
     margin-left: 10px;

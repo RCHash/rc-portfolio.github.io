@@ -14,6 +14,41 @@ function create_pie_chart(hdec, secbg) {
     });
 }
 
+// populate the secondary carousel
+function populate_sec_carousel() {
+    // get the carousel element
+    const carousel = $(".owl2");
+    // initialize after adding the new items.
+    carousel.owlCarousel({
+        loop:true,
+        items: 4,
+        autoplay: true,
+        autoplayTimeout: 4000,
+        loop: true,
+        smartSpeed: 2000,
+        responsiveRefreshRate:10,
+        // mouseDrag: false,
+        // touchDrag: false,
+        // margin:10,
+        // nav:true,
+        // change the visible items based on screen size
+        responsive:{
+            0:{
+                items:1
+            },
+            480:{
+                items:2
+            },
+            768:{
+                items:3
+            },
+            938:{
+                items:4
+            }
+        }
+    });
+}
+
 function filter() {
     $("#filters a").click(function() {
         // remove the current class from the current item on the list
@@ -130,12 +165,12 @@ $(window).on("load", function() {
         }
     }
 
-    // populate the carousel
+    // populate the primary carousel
     function populate_carousel(skill_data) {
         // if the skills dictionary isn't empty
         if (Object.keys(skill_data).length>0){
             // get the carousel element
-            const carousel = $(".owl-carousel");
+            const carousel = $(".owl1");
             // get the first skill as a template
             const skill_template = carousel.find(".skill").first();
             // if there is such a template
@@ -269,11 +304,6 @@ $(document).ready(function() {
         showCursor: false
     });
 
-    // enable Owl Carousel
-    // $('.owl-carousel').owlCarousel({
-    //     }
-    // });
-
     // get the top position of the skills section
     var skills_top_offset=$(".skills-section").offset().top;
     // get the top position of the stats section
@@ -328,6 +358,9 @@ $(document).ready(function() {
             create_pie_chart(hover_dec, sec_background);
         });
     });
+
+    // populate the secondary carousel
+    populate_sec_carousel();
 
     //upon the window scrolling
     $(window).scroll(function() {
