@@ -3,10 +3,13 @@
     {
         "Project Management":[99,"Used in most of my professional projects."],
         "Python":[95, "Used in most of my personal and professional projects."],
-        "Bash":[90, "Used in many of my personal projects."],
+        "Git":[90, "Used in most of my personal projects."],
+        "GitHub":[85, "Used in most of my personal projects."],
+        "Bash":[80, "Used in many of my personal projects."],
         "HTML":[65, "Used in some of my personal projects."],
         "JavaScript":[60, "Used in some of my personal projects."],
-        "CSS":[60, "Used in some of my personal projects."]
+        "CSS":[60, "Used in some of my personal projects."],
+        "SQL":[50, "Used in some of my personal projects."]
     },
     "portfolio":
     {
