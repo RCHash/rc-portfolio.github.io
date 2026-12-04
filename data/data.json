@@ -1,30 +1,30 @@
 {
     "data-percent":
     {
-        "Project Management":[99,"Used in most of my professional projects.","lm_project_management.png"],
-        "Python":[95, "Used in most of my personal and professional projects.","lm_python.png"],
-        "Git":[90, "Used in most of my personal projects.","lm_git.png"],
-        "GitHub":[85, "Used in most of my personal projects.","lm_github.png"],
-        "Bash":[80, "Used in many of my personal projects.","lm_bash.png"],
-        "HTML":[65, "Used in some of my personal projects.","lm_html.png"],
-        "JavaScript":[60, "Used in some of my personal projects.","lm_javascript.png"],
-        "CSS":[60, "Used in some of my personal projects.","lm_css.png"],
-        "SQL":[50, "Used in some of my personal projects.","lm_sql.png"]
+        "Project Management":[99,"Used in most of my professional projects.","lm_project_management.png","Project management icon."],
+        "Python":[95, "Used in most of my personal and professional projects.","lm_python.png","Python icon."],
+        "Git":[90, "Used in most of my personal projects.","lm_git.png","Git icon."],
+        "GitHub":[85, "Used in most of my personal projects.","lm_github.png","GitHub icon."],
+        "Bash":[80, "Used in many of my personal projects.","lm_bash.png","Bash icon."],
+        "HTML":[65, "Used in some of my personal projects.","lm_html.png","HTML icon."],
+        "JavaScript":[60, "Used in some of my personal projects.","lm_javascript.png","JavaScript icon."],
+        "CSS":[60, "Used in some of my personal projects.","lm_css.png","CSS icon."],
+        "SQL":[50, "Used in some of my personal projects.","lm_sql.png","SQL icon."]
     },
     "sec_skills":
     {
-        "Java":["lm_java.png","tool"],
-        "Docker":["lm_docker.png","tool"],
-        "Kubernetes":["lm_kubernetes.png","tool"],
-        "C":["lm_c.png","tool"],
+        "Java":["lm_java.png","tool","Java icon."],
+        "Docker":["lm_docker.png","tool","Docker icon."],
+        "Kubernetes":["lm_kubernetes.png","tool","Kubernetes icon."],
+        "C":["lm_c.png","tool","C icon."],
         "C++":["lm_cpp.png","tool"],
-        "Bootstrap":["lm_bootstrap.png","tech"],
-        "MySQL":["lm_mysql.png","tech"],
-        "PostgreSQL":["lm_postgresql.png","tech"],
-        "Node.js":["lm_node.png","tech"],
-        "R":["lm_r.png","tool"],
-        "PyTorch":["lm_pytorch.png","tech"],
-        "TensorFlow":["lm_tensorflow.png","tech"]
+        "Bootstrap":["lm_bootstrap.png","tech","Bootstrap icon."],
+        "MySQL":["lm_mysql.png","tech","MySQL icon."],
+        "PostgreSQL":["lm_postgresql.png","tech","PostgreSQL icon."],
+        "Node.js":["lm_node.png","tech","Node.js icon."],
+        "R":["lm_r.png","tool","R icon."],
+        "PyTorch":["lm_pytorch.png","tech","PyTorch icon."],
+        "TensorFlow":["lm_tensorflow.png","tech","TensorFlow icon."]
     },
     "portfolio":
     {

@@ -68,12 +68,14 @@ function populate_sec_carousel(secsk_data) {
                 // update the cloned skill's parameters
                 skill.find(".skill-name").first().text(key);
                 skill.find(".skill-img").first().prop("src","img/icons/"+value[0]);
+                skill.find(".skill-img").first().attr("alt",value[2]);
                 // append the skill to the carousel
                 carousel2.append(skill);
             } else if(value[1]==='tool') {
                 // update the cloned skill's parameters
                 skill.find(".skill-name").first().text(key);
                 skill.find(".skill-img").first().prop("src","img/icons/"+value[0]);
+                skill.find(".skill-img").first().attr("alt",value[2]);
                 // append the skill to the carousel
                 carousel3.append(skill);
             }
@@ -224,6 +226,7 @@ $(window).on("load", function() {
                     skill.find(".percent").text(value[0]);
                     skill.find(".skill-desc").text(value[1]);
                     skill.find(".skill-img").attr("src", "img/icons/"+value[2]);
+                    skill.find(".skill-img").attr("alt",value[3]);
                     // append the skill to the chart
                     carousel.append(skill);
                 });
