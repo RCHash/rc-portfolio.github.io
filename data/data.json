@@ -13,15 +13,15 @@
     },
     "sec_skills":
     {
-        "Java":"lm_java.png",
-        "Docker":"lm_docker.png",
-        "Kubernetes":"lm_kubernetes.png",
-        "C":"lm_c.png",
-        "C++":"lm_cpp.png",
-        "Bootstrap":"lm_bootstrap.png",
-        "MySQL":"lm_mysql.png",
-        "PostgreSQL":"lm_postgresql.png",
-        "Node.js":"lm_node.png"
+        "Java":["lm_java.png","tool"],
+        "Docker":["lm_docker.png","tech"],
+        "Kubernetes":["lm_kubernetes.png","tech"],
+        "C":["lm_c.png","tool"],
+        "C++":["lm_cpp.png","tool"],
+        "Bootstrap":["lm_bootstrap.png","tech"],
+        "MySQL":["lm_mysql.png","tech"],
+        "PostgreSQL":["lm_postgresql.png","tech"],
+        "Node.js":["lm_node.png","tech"]
     },
     "portfolio":
     {
