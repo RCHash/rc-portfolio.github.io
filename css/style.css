@@ -20,12 +20,34 @@
     --main_font: sans-serif;
 }
 
+.owl2 .skill-name,
+.owl3 .skill-name {
+    display: inline-block;
+    text-align: left;
+
+}
+
+.owl2 .skill-img,
+.owl3 .skill-img {
+    object-position: left center;
+    float: left;
+}
+
+.tools {
+    padding-top: 20px;
+}
+
 .owl-carousel .owl-item .skill-img {
     width: 30px;
     height: 30px;
-    display: inline-block;
+    /* display: inline-block; */
     margin-left: auto;
     margin-right: auto;
+    float: left;
+}
+
+.skill-container {
+    align-items: center;
 }
 
 .owl-carousel .owl-item h4 {

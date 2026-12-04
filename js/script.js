@@ -49,28 +49,38 @@ function initialize_carousel(carousel, forward) {
 // populate the secondary carousel
 function populate_sec_carousel(secsk_data) {
     // get the carousel element
-    const carousel = $(".owl2");
+    const carousel2 = $(".owl2");
+    const carousel3 = $(".owl3");
     // get the first skill as a template
-    const sec_skill_template = carousel.find(".tech-skill").first();
+    const sec_skill_template = carousel2.find(".tech-skill").first();
     // if there is such a template
     if (sec_skill_template.length) {
         // destroy the carousel
         // carousel.trigger("destroy.owl.carousel");
-        // carousel.empty();
+        carousel2.empty();
+        carousel3.empty();
         // for every skill data entry
         Object.entries(secsk_data).forEach(([key, value]) => {
-            console.log(typeof (key));
             // create a new skill based on the template
             const skill = sec_skill_template.clone();
-            // update the cloned skill's parameters
-            skill.find(".skill-name").first().text(key);
-            // append the skill to the carousel
-            // carousel.append(skill);
-            // initialize after adding the new items
-            // initialize_carousel(carousel, true);
-            // MISSING: CONTINUE IMPLEMENTATION
+            // if the skill is a tech skill
+            if (value[1]==='tech') {
+                // update the cloned skill's parameters
+                skill.find(".skill-name").first().text(key);
+                skill.find(".skill-img").first().prop("src","img/icons/"+value[0]);
+                // append the skill to the carousel
+                carousel2.append(skill);
+            } else if(value[1]==='tool') {
+                // update the cloned skill's parameters
+                skill.find(".skill-name").first().text(key);
+                skill.find(".skill-img").first().prop("src","img/icons/"+value[0]);
+                // append the skill to the carousel
+                carousel3.append(skill);
+            }
         });
-        ;
+        // initialize after adding the new items
+        initialize_carousel(carousel2, true);
+        initialize_carousel(carousel3, false);
     }
 }
 
