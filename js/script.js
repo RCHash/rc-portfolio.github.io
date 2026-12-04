@@ -327,8 +327,7 @@ $(document).ready(function() {
             $(".skill-img").each(function() {
                 if ($(this).prop("src")!=="") {
                     // change the icon path to light mode
-                    // $(this).prop("src","dm"+$(this).prop("src").plit("/").slice(9).slice(2));
-                    ; // MISSING: FIX THE CODE ABOVE
+                    $(this).prop("src",$(this).prop("src").replace("lm_","dm_"));
                 }
             });
         } else {
@@ -346,8 +345,7 @@ $(document).ready(function() {
             $(".skill-img").each(function() {
                 if ($(this).prop("src")!=="") {
                     // change the icon path to light mode
-                    // $(this).prop("src","lm"+$(this).prop("src").slice(2));
-                    ; // MISSING: FIX THE CODE ABOVE
+                    $(this).prop("src",$(this).prop("src").replace("dm_","lm_"));
                 }
             });
         }
