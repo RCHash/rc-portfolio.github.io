@@ -51,23 +51,26 @@ function populate_sec_carousel(secsk_data) {
     // get the carousel element
     const carousel = $(".owl2");
     // get the first skill as a template
-    const skill_template = carousel.find(".other-skill").first();
+    const sec_skill_template = carousel.find(".tech-skill").first();
     // if there is such a template
-    if (skill_template.length) {
+    if (sec_skill_template.length) {
         // destroy the carousel
         // carousel.trigger("destroy.owl.carousel");
         // carousel.empty();
-        // // for every skill data entry
-        // Object.entries(secsk_data).forEach(([key, value]) => {
-        //     // create a new skill based on the template
-        //     const skill = skill_template.clone();
-        //     // update the cloned skill's parameters
-        //     skill.find(".skill-name").first().text(key);
-        //     // append the skill to the chart
-        //     carousel.append(skill);
-        //     // initialize after adding the new items
-        //     initialize_carousel(carousel, false);
-        // });
+        // for every skill data entry
+        Object.entries(secsk_data).forEach(([key, value]) => {
+            console.log(typeof (key));
+            // create a new skill based on the template
+            const skill = sec_skill_template.clone();
+            // update the cloned skill's parameters
+            skill.find(".skill-name").first().text(key);
+            // append the skill to the carousel
+            // carousel.append(skill);
+            // initialize after adding the new items
+            // initialize_carousel(carousel, true);
+            // MISSING: CONTINUE IMPLEMENTATION
+        });
+        ;
     }
 }
 
@@ -214,6 +217,7 @@ $(window).on("load", function() {
                     // append the skill to the chart
                     carousel.append(skill);
                 });
+
                 // initialize after adding the new items
                 initialize_carousel(carousel, false);
             }
@@ -367,9 +371,6 @@ $(document).ready(function() {
             create_pie_chart(hover_dec, sec_background);
         });
     });
-
-    // populate the secondary carousel
-    populate_sec_carousel();
 
     //upon the window scrolling
     $(window).scroll(function() {
