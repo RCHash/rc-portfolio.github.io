@@ -20,10 +20,14 @@
     --main_font: sans-serif;
 }
 
+.owl1 .skill-name,
 .owl2 .skill-name,
 .owl3 .skill-name {
     display: inline-block;
     text-align: left;
+    font-weight: 550;
+    padding-right: 5px;
+    /* max-width: 60px; */
 
 }
 
