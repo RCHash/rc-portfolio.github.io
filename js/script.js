@@ -323,6 +323,14 @@ $(document).ready(function() {
             // update the colors to pass to the pie charts
             hover_dec=dm_hover_decoration;
             sec_background=dm_secondary_decoration;
+            // update the skill icons
+            $(".skill-img").each(function() {
+                if ($(this).prop("src")!=="") {
+                    // change the icon path to light mode
+                    // $(this).prop("src","dm"+$(this).prop("src").plit("/").slice(9).slice(2));
+                    ; // MISSING: FIX THE CODE ABOVE
+                }
+            });
         } else {
             // change the colors to light mode
             $("html").css("--main_background",main_background);
@@ -334,6 +342,14 @@ $(document).ready(function() {
             // update the colors to pass to the pie charts
             hover_dec=hover_decoration;
             sec_background=secondary_background;
+            // update the skill icons
+            $(".skill-img").each(function() {
+                if ($(this).prop("src")!=="") {
+                    // change the icon path to light mode
+                    // $(this).prop("src","lm"+$(this).prop("src").slice(2));
+                    ; // MISSING: FIX THE CODE ABOVE
+                }
+            });
         }
         // update the pie charts
         $('.chart').each(function() {

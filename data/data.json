@@ -1,27 +1,27 @@
 {
     "data-percent":
     {
-        "Project Management":[99,"Used in most of my professional projects.","project_management.png"],
-        "Python":[95, "Used in most of my personal and professional projects.","python.png"],
-        "Git":[90, "Used in most of my personal projects.","git.png"],
-        "GitHub":[85, "Used in most of my personal projects.","github.png"],
-        "Bash":[80, "Used in many of my personal projects.","bash.png"],
-        "HTML":[65, "Used in some of my personal projects.","html.png"],
-        "JavaScript":[60, "Used in some of my personal projects.","javascript.png"],
-        "CSS":[60, "Used in some of my personal projects.","css.png"],
-        "SQL":[50, "Used in some of my personal projects.","sql.png"]
+        "Project Management":[99,"Used in most of my professional projects.","lm_project_management.png"],
+        "Python":[95, "Used in most of my personal and professional projects.","lm_python.png"],
+        "Git":[90, "Used in most of my personal projects.","lm_git.png"],
+        "GitHub":[85, "Used in most of my personal projects.","lm_github.png"],
+        "Bash":[80, "Used in many of my personal projects.","lm_bash.png"],
+        "HTML":[65, "Used in some of my personal projects.","lm_html.png"],
+        "JavaScript":[60, "Used in some of my personal projects.","lm_javascript.png"],
+        "CSS":[60, "Used in some of my personal projects.","lm_css.png"],
+        "SQL":[50, "Used in some of my personal projects.","lm_sql.png"]
     },
     "sec_skills":
     {
-        "Java":"java.png",
-        "Docker":"docker.png",
-        "Kubernetes":"kubernetes.png",
-        "C":"c.png",
-        "C++":"cpp.png",
-        "Bootstrap":"bootstrap.png",
-        "MySQL":"mysql.png",
-        "PostgreSQL":"postgresql.png",
-        "Node.js":"node.png"
+        "Java":"lm_java.png",
+        "Docker":"lm_docker.png",
+        "Kubernetes":"lm_kubernetes.png",
+        "C":"lm_c.png",
+        "C++":"lm_cpp.png",
+        "Bootstrap":"lm_bootstrap.png",
+        "MySQL":"lm_mysql.png",
+        "PostgreSQL":"lm_postgresql.png",
+        "Node.js":"lm_node.png"
     },
     "portfolio":
     {
