@@ -271,10 +271,36 @@ body {
     margin-left: 10px;
 }
 
-.percent {
-    position: absolute;
-    left: 80px;
-    bottom: 50px;
+@media (max-width: 480px) {
+    .percent {
+        position: absolute;
+        left: 135px;
+        bottom: 50px;
+    }
+}
+
+@media (768px >= width > 480px) {
+    .percent {
+        position: absolute;
+        left: 95px;
+        bottom: 50px;
+    }
+}
+
+@media (1200px >= width > 768px) {
+    .percent {
+        position: absolute;
+        left: 80px;
+        bottom: 50px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .percent {
+        position: absolute;
+        left: 105px;
+        bottom: 50px;
+    }
 }
 
 .chart .percent {
