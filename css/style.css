@@ -272,9 +272,10 @@ body {
 }
 
 .percent {
-    bottom: 50px;
-    left: 40%;
-    position: absolute;
+    top: 50px;
+    position: fixed;
+    width: 100%;
+    left: 5%;
 }
 
 .chart .percent {
