@@ -210,6 +210,7 @@ $(window).on("load", function() {
                     skill.find(".chart").attr("data-percent", value[0]);
                     skill.find(".percent").text(value[0]);
                     skill.find(".skill-desc").text(value[1]);
+                    skill.find(".skill-img").attr("src", "img/icons/"+value[2]);
                     // append the skill to the chart
                     carousel.append(skill);
                 });
