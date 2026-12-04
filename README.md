@@ -51,7 +51,7 @@ This project was built with JavaScript, HTML and CSS. The third-party libraries 
     9. Fancybox (free to use for non-commercial purposes);
     10. Isotope (free to use for non-commercial purposes);
 
-It also uses free-to-use images from [Pexels](https://www.pexels.com/).
+It also uses free-to-use images from [Pexels](https://www.pexels.com/), and icons from [Icons8](https://icons8.com/) and [Font Awesome](https://fontawesome.com/).
 ### 4. Contact
 You can find contact information [here](https://rchash.github.io/rc-portfolio.github.io/).
 ### 5. Acknowledgements
