@@ -14,14 +14,17 @@
     "sec_skills":
     {
         "Java":["lm_java.png","tool"],
-        "Docker":["lm_docker.png","tech"],
-        "Kubernetes":["lm_kubernetes.png","tech"],
+        "Docker":["lm_docker.png","tool"],
+        "Kubernetes":["lm_kubernetes.png","tool"],
         "C":["lm_c.png","tool"],
         "C++":["lm_cpp.png","tool"],
         "Bootstrap":["lm_bootstrap.png","tech"],
         "MySQL":["lm_mysql.png","tech"],
         "PostgreSQL":["lm_postgresql.png","tech"],
-        "Node.js":["lm_node.png","tech"]
+        "Node.js":["lm_node.png","tech"],
+        "R":["lm_r.png","tool"],
+        "PyTorch":["lm_pytorch.png","tech"],
+        "TensorFlow":["lm_tensorflow.png","tech"]
     },
     "portfolio":
     {
