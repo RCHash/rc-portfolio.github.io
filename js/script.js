@@ -14,13 +14,14 @@ function create_pie_chart(hdec, secbg) {
     });
 }
 
-function initialize_carousel(carousel, forward) {
+function initialize_carousel(carousel, forward, sec) {
     carousel.owlCarousel({
         loop:true,
         items: 4,
         autoplay: true,
         autoplayTimeout: 4000,
         loop: true,
+        center: sec,
         smartSpeed: 2000,
         rtl: forward, // loop direction
         responsiveRefreshRate:10,
@@ -37,10 +38,16 @@ function initialize_carousel(carousel, forward) {
             480:{
                 items:2
             },
-            768:{
+            // 768:{
+            //     items:3
+            // },
+            938:{
                 items:3
             },
-            938:{
+            // 938:{
+            //     items:4
+            // },
+            1200:{
                 items:4
             }
         }
@@ -82,8 +89,8 @@ function populate_sec_carousel(secsk_data) {
             }
         });
         // initialize after adding the new items
-        initialize_carousel(carousel2, true);
-        initialize_carousel(carousel3, false);
+        initialize_carousel(carousel2, true, true);
+        initialize_carousel(carousel3, false, true);
     }
 }
 
@@ -233,7 +240,7 @@ $(window).on("load", function() {
                 });
 
                 // initialize after adding the new items
-                initialize_carousel(carousel, false);
+                initialize_carousel(carousel, false, false);
             }
             // get the chart element
             $('.chart').each(function() {
