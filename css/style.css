@@ -28,13 +28,29 @@
     font-weight: 550;
     padding-right: 5px;
     /* max-width: 60px; */
+    /* padding-left: 10px; */
 
+}
+
+.skill-container,
+.tech-skill,
+.tool-skill {
+    width: 240px;
+    padding: 15px 20px;
+    display: inline-block;
+    margin-top: 20px;
+    border: 1px solid var(--secondary_foreground);
+    border-radius: 8px;
+    margin-top: 20px;
+    font-weight: bold;
+    /* this is inserted here so that the skill can be clearly evident regardless of mouse hover */
+    text-decoration: none;
 }
 
 .owl2 .skill-img,
 .owl3 .skill-img {
-    object-position: left center;
-    float: left;
+    object-position: center right;
+    float: right;
 }
 
 .tools {
@@ -54,10 +70,10 @@
     align-items: center;
 }
 
-.owl-carousel .owl-item h4 {
+/* .owl-carousel .owl-item h4 {
     width: 132px;
     display: inline-block;
-}
+} */
 
 /* The switch - the box around the slider */
 .switch {

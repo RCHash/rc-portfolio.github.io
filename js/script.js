@@ -24,6 +24,7 @@ function initialize_carousel(carousel, forward) {
         smartSpeed: 2000,
         rtl: forward, // loop direction
         responsiveRefreshRate:10,
+        checkVisible: true,
         // mouseDrag: false,
         // touchDrag: false,
         // margin:10,
