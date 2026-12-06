@@ -308,7 +308,7 @@ $(document).ready(function() {
     // enable Typed JS for the element with class 'sub-typed'
     var sub_typed=new Typed('.sub-typed', {
         // set the strings and a timer of 1.5 seconds to wait after typing before moving on to the next string
-        strings: ['Project Manager (PMP&#174;).^1500','Computer Science Undergraduate.^1500','Mechanical Engineer.^1500','Master in Business Administration.^1500'],
+        strings: ['Certified Project Manager (PMP&#174;).^1500','Computer Science Undergraduate.^1500','Mechanical Engineer.^1500','Master in Business Administration.^1500'],
         typeSpeed: 70,
         loop: true,
         startDelay: 2000,

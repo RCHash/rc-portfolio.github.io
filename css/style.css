@@ -321,6 +321,18 @@ body {
     left: 5%;
 }
 
+/* MISSING: FIGURE OUT THE BEST BREAK POINTS FOR THIS */
+/* @media (max-width: 575px) {
+    .percent {
+        left: 0%;
+    }
+}
+@media (min-width: 575px) {
+    .percent {
+        left: 5%;
+    }
+} */
+
 .chart .percent {
     /* line-height: 152px; */
     display: inline-block;
