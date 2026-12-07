@@ -35,6 +35,7 @@
 .skill-container,
 .tech-skill,
 .tool-skill {
+    box-shadow: 0 0 2px var(--main_foreground);
     width: 240px;
     padding: 15px 20px;
     display: inline-block;
