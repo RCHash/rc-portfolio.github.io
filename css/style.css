@@ -24,7 +24,6 @@
 .owl-wrap {
     position: relative;
 }
-
 .owl-wrap::before,
 .owl-wrap::after {
   content: "";
@@ -36,15 +35,19 @@
   /* lets pointer and touch interactions pass through to the carousel */
   pointer-events: none;
 }
-
 .owl-wrap::before {
     left: 0;
     background: linear-gradient(to right, var(--main_background) 0%, transparent 100%);
 }
-
 .owl-wrap::after {
     right: 0;
     background: linear-gradient(to left, var(--main_background) 0%, transparent 100%);
+}
+
+.skill-desc {
+    text-shadow: 0px 2px 5px rgba(0,0,0,0.4);
+    font-weight: bold;
+    margin: 5%;
 }
 
 .owl1 .skill-name,

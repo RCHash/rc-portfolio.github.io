@@ -30,7 +30,8 @@
     {
         "Portfolio Page":["html css javascript","https://github.com/RCHash/rc-portfolio.github.io","Portfolio_Page.png","Portfolio_Page_thumb.png","A custom-made professional portfolio website."],
         "Mobile Linux Search Tool":["python","https://github.com/RCHash/MobileLinuxSearch","MobileSearchTool.jpg","MobileSearchTool_thumb.jpg","A mobile Linux OS search tool made to find the best compatible De-Googled mobile OS for your device."],
-        "MacChanger Automation Tool":["bash","https://github.com/RCHash/MacChanger","MacChangerTool.jpg","MacChangerTool_thumb.jpg","A MAC address changer for increased local network privacy."]
+        "MacChanger Automation Tool":["bash","https://github.com/RCHash/MacChanger","MacChangerTool.jpg","MacChangerTool_thumb.jpg","A MAC address changer for increased local network privacy."],
+        "Scriptures to Markdown":["python","","ScripturesToMarkdown.png","ScripturesToMarkdown_thumb.png","A tool that converts an excel file with scriptures text into linked Markdown files that display beautifully on tools like Obsidian and makes it easy to navigate and search for a better reading experience."]
     },
     "testimonials":
     {
