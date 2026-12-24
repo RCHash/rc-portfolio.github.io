@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rchash.github.io/rc-portfolio.github.io/sitemap.xml
